@@ -10,7 +10,7 @@ function App() {
   const [error, setError] = useState('')
   const loadNotes = async () => {
   try {
-    const response = await axios.get('/api/notes')
+    const response = await axios.get('https://css2-xw1v.onrender.com/api/notes')
     console.log('NOTES:', response.data)
     setNotes(response.data)
   } catch (error) {
@@ -32,7 +32,7 @@ const saveNote = async () => {
     setLoading(true)
     setError('')
 
-    await axios.post('/api/notes', {
+    await axios.post('https://css2-xw1v.onrender.com/api/notes',  {
       content: newNote
     })
 
